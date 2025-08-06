@@ -172,7 +172,7 @@ const RiskForms = () => {
           </button>
           <button
             className="primary-button"
-            onClick={() => navigate("/dashboard")}
+            onClick={() => navigate("/")}
           >
             Return To Dashboard
           </button>
